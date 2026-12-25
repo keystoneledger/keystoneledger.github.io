@@ -50,15 +50,15 @@ The banner at the top of the page shows a real-time summary of payments recorded
 
 ### Top Payees and Top Accounts — current year
 
-Two pie charts appear side by side. The left chart shows the ten vendors or recipients who received the most money in the *current fiscal year*. The right chart shows the ten account codes — Pennsylvania's internal budget categories — that saw the most spending. Hover over a row in either legend table to highlight that slice of the pie. Click a row to open a detailed view showing that payee's or account's payment history for the current year.
+Two pie charts appear side by side. The left chart shows the ten vendors or recipients who received the most money in the *current calendar year*. The right chart shows the ten account codes — Pennsylvania's internal budget categories — that saw the most spending. Hover over a row in either legend table to highlight that slice of the pie. Click a row to open a detailed view showing that payee's or account's payment history for the current year.
 
 ### Spend by Month — All Years (radar chart)
 
 The radar chart in the upper-right card shows how spending is distributed across the 12 calendar months when all years of data are combined. Months with larger spokes had higher total spending across the full history of the dataset. This is useful for spotting seasonal patterns — for example, many government payment systems process large disbursements at certain points in the fiscal year regardless of which year it is.
 
-### Fiscal Year [Year]
+### Calendar Year [Year]
 
-This section shows the current fiscal year's total spending alongside a trend line of monthly totals for the trailing 12 months. Click the "Fiscal Year" heading to open a full breakdown of every payment in that year. The blue dollar figure in the subtitle is the year-to-date total as of the report date.
+This section shows the current calendar year's total spending alongside a trend line of monthly totals for the trailing 12 months. Click the "Calendar Year" heading to open a full breakdown of every payment in that year. The blue dollar figure in the subtitle is the year-to-date total as of the report date. Years on this site run from January to December, by invoice date. Pennsylvania's own fiscal year runs from July to June, so these totals do not match state budget years.
 
 ### Prior Years
 

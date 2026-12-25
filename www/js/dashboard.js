@@ -624,7 +624,7 @@
   }
 
   async function openYear(year) {
-    openModal(`Fiscal Year ${year}`);
+    openModal(`Calendar Year ${year}`);
     setModalChart(null);
     renderTable([], standardColumns());
 
@@ -1414,7 +1414,7 @@
           fill: true,
           tension: 0.3,
           // Visible circle markers at every data point, matching the
-          // Fiscal Year trend chart's pointRadius/pointHoverRadius
+          // Calendar Year trend chart's pointRadius/pointHoverRadius
           // (renderTrailing365Chart above) so hover locations are
           // equally obvious on both charts.
           pointRadius: 3,
@@ -2014,7 +2014,7 @@
       if (acct)  return `All payments charged to account ${acct} ${period}`;
       if (desc)  return `All payments with description \u201c${desc}\u201d ${period}`;
       if (month && year) return `All payments in ${MN[month]} ${year}`;
-      if (year)  return `All payments in fiscal year ${year}`;
+      if (year)  return `All payments in calendar year ${year}`;
       return "";
     }
 
@@ -2178,8 +2178,8 @@
     // ------------------------------------------------------------------
 
     async function renderYear(year) {
-      if (titleEl) titleEl.textContent = `Fiscal Year ${year}`;
-      document.title = `Fiscal Year ${year} — Keystone Ledger Lens`;
+      if (titleEl) titleEl.textContent = `Calendar Year ${year}`;
+      document.title = `Calendar Year ${year} — Keystone Ledger Lens`;
 
       const records = [];
       for (let m = 1; m <= 12; m++) {
